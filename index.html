@@ -7,7 +7,7 @@
   <meta name="description" content="Minghua Liu is an MSc researcher in artificial intelligence at the Institute of Software, Chinese Academy of Sciences. Research interests include uncertainty quantification, trustworthy language models, and world models.">
   <link rel="canonical" href="https://liu-ming-hua.github.io/">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="stylesheet" href="/assets/css/academic-home.css">
+  <link rel="stylesheet" href="/assets/css/academic-home.css?v=4">
   <title>Minghua Liu · Trustworthy AI Research</title>
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Minghua Liu · Trustworthy AI Research">
@@ -26,7 +26,7 @@
         <a href="#robot-demos">Robot demos</a>
         <a href="#software">Software</a>
         <a href="#background">Background</a>
-        <a href="/files/Minghua_Liu_CV.pdf" type="application/pdf">CV (PDF)</a>
+        <a href="/files/Minghua_Liu_CV.pdf?v=aamas27" type="application/pdf">CV (PDF)</a>
         <a class="nav-contact" href="mailto:liuminghua24@mails.ucas.ac.cn">Contact <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
@@ -40,7 +40,7 @@
         <p class="hero-intro">I’m <strong>Minghua Liu <span lang="zh-Hans">(刘明华)</span></strong>, an MSc researcher at the Institute of Software, Chinese Academy of Sciences, advised by Prof. Lijun Zhang. I work on uncertainty quantification for large language models and on turning uncertainty into useful signals for reliable decisions.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#research">Explore my research <span aria-hidden="true">↘</span></a>
-          <a class="button button-text" href="/files/Minghua_Liu_CV.pdf" type="application/pdf">View my CV (PDF) <span aria-hidden="true">↗</span></a>
+          <a class="button button-text" href="/files/Minghua_Liu_CV.pdf?v=aamas27" type="application/pdf">View my CV (PDF) <span aria-hidden="true">↗</span></a>
         </div>
         <div class="hero-links" aria-label="Research profiles">
           <a href="https://github.com/liu-ming-hua" rel="me">GitHub <span aria-hidden="true">↗</span></a>
@@ -72,8 +72,17 @@
     </section>
 
     <section class="section section-tinted" id="publications" aria-labelledby="publications-title"><div class="wrap">
-      <div class="section-heading"><div><p class="section-kicker">02 / Research outputs</p><h2 id="publications-title">Publications &amp; preprints.</h2></div><p class="section-lead">Publication status is shown explicitly; a submission is not presented as an accepted paper.</p></div>
+      <div class="section-heading"><div><p class="section-kicker">02 / Research outputs</p><h2 id="publications-title">Publications &amp; preprints.</h2></div><p class="section-lead">My recent work asks how to measure uncertainty in language models and when to act on it.</p></div>
       <div class="paper-list">
+        <article class="paper">
+          <div class="paper-meta"><span class="pill">AAMAS 2027</span><span>Accepted</span></div>
+          <div class="paper-body">
+            <h3>When Should LLM Reasoning Consult Another Model? Uncertainty-Guided Cross-Source Response Acquisition</h3>
+            <p><strong>Minghua Liu</strong> and Zichuan Lin</p>
+            <p class="paper-note">Should a model try again or ask another model? UCRA uses uncertainty to guide that choice and combines the resulting answers.</p>
+            <a class="inline-link" href="https://github.com/liu-ming-hua/UCRA">View code <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
         <article class="paper"><div class="paper-meta"><span class="pill">Preprint · submitted</span><span>2026</span></div><div class="paper-body"><h3>Beyond Semantic Equivalence: Logical Graphs for LLM Uncertainty Quantification</h3><p>Yanni Dong*, <strong>Minghua Liu*</strong>, et al. <span class="muted">*Co-first authors.</span></p><p class="paper-note">Uses logical graphs and contradiction-aware probability propagation to refine uncertainty estimates for generated answers. Manuscript submitted for AAAI 2027 consideration; not accepted or published in conference proceedings.</p><a class="inline-link" href="https://arxiv.org/abs/2607.16868">Read the preprint <span aria-hidden="true">↗</span></a></div></article>
         <article class="paper"><div class="paper-meta"><span class="pill pill-muted">Journal article</span><span>2023</span></div><div class="paper-body"><h3 lang="zh-Hans">基于微信小程序的学业互助平台研究与实现</h3><p><strong>Minghua Liu</strong>, Lele Wang, Heng Ge, et al. <em lang="zh-Hans">微处理机</em>, 44(5), 21–26. <span class="muted">Published in Chinese.</span></p></div></article>
       </div>
@@ -100,6 +109,10 @@
         <article class="robot-card"><div class="robot-video"><video controls muted playsinline preload="none" aria-label="Robot demonstration: opening the refrigerator" poster="/assets/videos/open_bridge.jpg"><source src="/assets/videos/open_bridge.mp4" type="video/mp4">Your browser does not support video playback.</video></div><div class="robot-card-copy"><span class="robot-label">01 / Manipulation</span><h3>Opening the refrigerator</h3><p>A short demonstration of a robot interacting with a refrigerator.</p></div></article>
         <article class="robot-card"><div class="robot-video"><video controls muted playsinline preload="none" aria-label="Robot demonstration: retrieving a cola" poster="/assets/videos/take_cola_from_bridge.jpg"><source src="/assets/videos/take_cola_from_bridge.mp4" type="video/mp4">Your browser does not support video playback.</video></div><div class="robot-card-copy"><span class="robot-label">02 / Object retrieval</span><h3>Retrieving a cola</h3><p>A robot manipulation demonstration involving a drink.</p></div></article>
         <article class="robot-card"><div class="robot-video"><video controls muted playsinline preload="none" aria-label="Robot demonstration: cleaning a desk" poster="/assets/videos/tianji_clean_desk.jpg"><source src="/assets/videos/tianji_clean_desk.mp4" type="video/mp4">Your browser does not support video playback.</video></div><div class="robot-card-copy"><span class="robot-label">03 / Tabletop task</span><h3>Clearing a desk</h3><p>A tabletop manipulation demonstration in a real environment.</p></div></article>
+        <article class="robot-card">
+          <div class="robot-video"><video controls muted playsinline preload="none" aria-label="Unitree G1 operating a pedal bin" poster="/assets/videos/g1-pedal-bin.jpg"><source src="/assets/videos/g1-pedal-bin.mp4" type="video/mp4">Your browser does not support video playback.</video></div>
+          <div class="robot-card-copy"><span class="robot-label">04 / Whole-body control</span><h3>Operating a pedal bin</h3><p>The Unitree G1 presses the pedal with one foot, reaches forward to release an object, then returns to standing.</p></div>
+        </article>
       </div>
     </div></section>
 
@@ -120,7 +133,7 @@
           <p class="software-subtitle">Uncertainty-guided cross-source response acquisition</p>
           <p>Uses semantic uncertainty to decide when to consult an additional model, then combines answers with source-aware weighting. The repository provides a lightweight Python reference implementation, examples, and tests.</p>
           <div class="software-detail"><strong>What it shows</strong><span>Turning an uncertainty estimate into an explicit, testable decision policy.</span></div>
-          <div class="software-card-bottom"><span>LLM uncertainty · Python</span><a href="https://github.com/liu-ming-hua/UCRA" rel="noopener noreferrer" aria-label="View UCRA on GitHub">View repository ↗</a></div>
+          <div class="software-card-bottom"><span>AAMAS 2027 · Python</span><a href="https://github.com/liu-ming-hua/UCRA" rel="noopener noreferrer" aria-label="View UCRA on GitHub">View repository ↗</a></div>
         </article>
         <article class="software-card">
           <div class="software-card-top"><span class="software-kind">Agent infrastructure</span><span class="software-number">03 / 04</span></div>
